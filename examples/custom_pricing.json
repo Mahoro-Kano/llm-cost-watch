@@ -1,0 +1,8 @@
+{
+  "currency": "USD",
+  "models": {
+    "gpt-4o": {"provider": "openai", "input_per_1m": 2.0, "cached_input_per_1m": 1.0, "output_per_1m": 8.0},
+    "my-local-llm": {"provider": "local", "input_per_1m": 0.05, "output_per_1m": 0.1},
+    "deepseek-chat": {"output_per_1m": 0.9}
+  }
+}

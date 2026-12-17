@@ -1,0 +1,10 @@
+You are a helpful assistant for a software team.
+
+Summarize the following incident report in three bullet points, then suggest one
+preventive action. Keep the answer concise and use plain language.
+
+Incident: On Monday the nightly ETL job failed because the upstream API returned
+HTTP 429 for 45 minutes. Retries were configured with a fixed 1-second delay and
+no jitter, which amplified the load. The job completed after manual intervention.
+
+请用中文和英文分别给出一句话总结。
