@@ -36,9 +36,9 @@ dev = ["build", "twine"]
 llm-cost-watch = "llm_cost_watch.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/your-org/llm-cost-watch"
-Issues = "https://github.com/your-org/llm-cost-watch/issues"
-Changelog = "https://github.com/your-org/llm-cost-watch/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/Mahoro-Kano/llm-cost-watch"
+Issues = "https://github.com/Mahoro-Kano/llm-cost-watch/issues"
+Changelog = "https://github.com/Mahoro-Kano/llm-cost-watch/blob/main/CHANGELOG.md"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -5,7 +5,7 @@ Thanks for your interest in contributing!
 ## Development setup
 
 ```bash
-git clone https://github.com/your-org/llm-cost-watch.git
+git clone https://github.com/Mahoro-Kano/llm-cost-watch.git
 cd llm-cost-watch
 python3 -m venv .venv && . .venv/bin/activate
 PYTHONPATH=src python3 -m llm_cost_watch --help

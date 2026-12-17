@@ -24,7 +24,7 @@
 From source:
 
 ```bash
-git clone https://github.com/your-org/llm-cost-watch.git
+git clone https://github.com/Mahoro-Kano/llm-cost-watch.git
 cd llm-cost-watch
 pip install .
 llm-cost-watch --version
